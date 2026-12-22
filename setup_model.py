@@ -12,7 +12,7 @@ from sklearn.feature_selection import SelectKBest, VarianceThreshold, f_classif
 from sklearn.svm import SVC
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, f1_score, classification_report, confusion_matrix
-from modules.image_processing import extract_features
+from image_processing import extract_features
 
 ROOT = Path(__file__).resolve().parent
 RAW = ROOT / 'data' / 'neu_download'
