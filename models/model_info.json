@@ -1,0 +1,15 @@
+{
+  "dataset":"NEU-CLS",
+  "image_count":1800,
+  "class_counts":{
+    "crazing":300,
+    "inclusion":300,
+    "patches":300,
+    "pitted_surface":300,
+    "rolled-in_scale":300,
+    "scratches":300
+  },
+  "best_model":"SVM",
+  "accuracy":0.9694444444,
+  "macro_f1":0.9694823678
+}
