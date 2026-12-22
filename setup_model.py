@@ -17,7 +17,7 @@ from image_processing import extract_features
 ROOT = Path(__file__).resolve().parent
 RAW = ROOT / 'data' / 'neu_download'
 READY = ROOT / 'data' / 'prepared'
-MODEL_DIR = ROOT / 'models'
+MODEL_DIR = ROOT
 RESULTS = ROOT / 'results'
 MODEL_PATH = MODEL_DIR / 'defect_classifier.joblib'
 ZIP_PATH = ROOT / 'data' / 'neu_cls.zip'
