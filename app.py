@@ -15,7 +15,8 @@ from image_processing import (
     to_rgb, to_gray, enhance_image, apply_filter, fft_spectrum,
     frequency_filter, segment_image, morphology, extract_features
 )
-
+MODEL_PATH = Path(__file__).parent / "defect_classifier.joblib"
+INFO_PATH = Path(__file__).parent / "model_info.json"
 st.set_page_config(page_title="AI Surface Defect Analysis", page_icon="🔍", layout="wide")
 st.title("AI-Based Intelligent Image Processing and Analysis System")
 st.caption("Digital Image Processing • Surface Defect Analysis • Machine Learning")
