@@ -11,7 +11,7 @@ import pandas as pd
 import streamlit as st
 import matplotlib.pyplot as plt
 from PIL import Image
-from modules.image_processing import (
+from image_processing import (
     to_rgb, to_gray, enhance_image, apply_filter, fft_spectrum,
     frequency_filter, segment_image, morphology, extract_features
 )
